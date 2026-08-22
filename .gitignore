@@ -1,0 +1,21 @@
+# WordPress sensitive files
+wp-config.php
+wp-config-*.php
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Logs
+*.log
+debug.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache and temporary files
+wp-content/cache/
+wp-content/upgrade/
